@@ -1,0 +1,22 @@
+2026-05-03 23:01:18,784 - Mock Version: 6.7
+2026-05-03 23:01:18,786 - Start(bootstrap): chroot init
+2026-05-03 23:01:18,792 - Start(bootstrap): cleaning package manager metadata
+2026-05-03 23:01:18,794 - Finish(bootstrap): cleaning package manager metadata
+2026-05-03 23:01:19,191 - Finish(bootstrap): chroot init
+2026-05-03 23:01:19,192 - Start: chroot init
+2026-05-03 23:01:19,196 - Start: unpacking root cache
+2026-05-03 23:01:20,702 - Finish: unpacking root cache
+2026-05-03 23:01:20,704 - Start: cleaning package manager metadata
+2026-05-03 23:01:20,711 - Finish: cleaning package manager metadata
+2026-05-03 23:01:21,189 - Start: dnf4 update
+2026-05-03 23:01:29,097 - Finish: dnf4 update
+2026-05-03 23:01:29,489 - Finish: chroot init
+2026-05-03 23:01:29,489 - Start: build phase for mysql-community-5.7.44-1.el9.src.rpm
+2026-05-03 23:01:29,490 - Start: build setup for mysql-community-5.7.44-1.el9.src.rpm
+2026-05-03 23:02:13,241 - Finish: build setup for mysql-community-5.7.44-1.el9.src.rpm
+2026-05-03 23:02:13,242 - Start: rpmbuild mysql-community-5.7.44-1.el9.src.rpm
+2026-05-03 23:02:13,242 - Start: Outputting list of installed packages
+2026-05-03 23:02:13,505 - Finish: Outputting list of installed packages
+2026-05-04 00:20:41,706 - Finish: rpmbuild mysql-community-5.7.44-1.el9.src.rpm
+2026-05-04 00:20:47,026 - Finish: build phase for mysql-community-5.7.44-1.el9.src.rpm
+2026-05-04 00:20:47,274 - Finish: run
